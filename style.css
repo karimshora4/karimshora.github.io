@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfdff;
+    color: #1f3550;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #b9dcff;
+    color: #0f2f4d;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    background-color: #6f84c7;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 6px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 12px;
+    display: block;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #90a1de;
+}
+
+main {
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+
+.karim {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+.karim h2 {
+    margin-bottom: 12px;
+    color: #5065b4;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #d7e0f4;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #6f84c7;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f3f7ff;
+}
+
+tr:hover {
+    background-color: #e5eeff;
+}
+
+form {
+    margin-top: 10px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #c5d2ef;
+    border-radius: 6px;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #6f84c7;
+}
+
+button {
+    background-color: #6f84c7;
+    color: #ffffff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #90a1de;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #b9dcff;
+    color: #0f2f4d;
+    margin-top: 20px;
+}
+
+@media (max-width: 500px) {
+    nav ul {
+        justify-content: flex-start;
+        overflow-x: auto;
+        white-space: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    nav ul li {
+        flex: 0 0 auto;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    th,
+    td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

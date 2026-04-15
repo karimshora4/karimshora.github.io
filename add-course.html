@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Shora Academy</h1>
+        <p>Personal Course Organizer</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="my-courses.html">My Courses</a></li>
+            <li><a href="add-course.html">Add Course</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="karim">
+            <h2>Add New Course</h2>
+            <form action="#" method="post">
+                <label for="course name">Course Name</label>
+                <input type="text" id="course name" name="course name" placeholder="Enter course name" required>
+
+                <label for="instructor">Instructor</label>
+                <input type="text" id="instructor" name="instructor" placeholder="Enter instructor name" required>
+
+                <label for="hours">Credit Hours</label>
+                <input type="number" id="hours" name="hours" min="1" max="5" placeholder="Enter credit hours" required>
+
+                <label for="notes">Notes</label>
+                <textarea id="notes" name="notes" rows="5" placeholder="Write your notes here"></textarea>
+
+                <button type="submit">Add Course</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 shora academy. All rights reserved.Created by:Karim Ahmed</p>
+    </footer>
+</body>
+</html>
